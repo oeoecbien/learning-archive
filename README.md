@@ -1,28 +1,32 @@
 # Learning Archive
 
-Archive of academic coursework, introductory tutorials, and foundational exercises collected during my Computer Science & Applied Mathematics studies.
+Academic exercises, coursework labs, and introductory tutorials.
 
-For curated, production-oriented and showcase projects, see:
-- **Curated Projects:** [melih0132/all-my-projects](https://github.com/melih0132/all-my-projects)
-- **Portfolio:** [melih0132.github.io](https://melih0132.github.io)
+## Overview
 
-## Contents
+Archive of earlier learning projects separated from [melih0132/all-my-projects](https://github.com/melih0132/all-my-projects).
 
-```text
-├── docker/
-│   └── basics/                  → Minimal Alpine container & Sass compilation labs
-├── dotnet/
-│   ├── csharp-console/          → Console exercises (bank account, minesweeper)
-│   └── films-console/           → Introductory EF Core console lab
-├── mobile/
-│   ├── flutter/namer-app/       → Official Flutter starter app
-│   ├── kotlin/                  → Android Basics with Compose codelabs (affirmations, dice-roller, happy-birthday, lemonade)
-│   └── swift/                   → Swift playgrounds, UIKit study guide & project guides
-├── python/
-│   ├── algorithms/              → Data structures, recursion, fractals
-│   ├── quiz-game/               → CLI JSON quiz
-│   └── utilities/               → Small standalone scripts (wallpaper, tasks, rock-paper-scissors)
-└── web/
-    ├── front/                   → Typing website (AzerType) & DOM/AJAX exercises
-    └── php-poo/                 → Introductory PHP OOP & MVC exercises
+## Layout
+
 ```
+├── docker/
+│   └── basics/            → Alpine container, Sass compilation
+├── dotnet/
+│   ├── csharp-console/    → bank-account, demineur-console
+│   └── films-console/     → EF Core console lab
+├── mobile/
+│   ├── flutter/           → namer-app
+│   ├── kotlin/            → affirmations, dice-roller, happy-birthday, lemonade
+│   └── swift/             → playgrounds, UIKit study guide, project guides
+├── python/
+│   ├── algorithms/        → Data structures, recursion, fractals
+│   ├── quiz-game/         → CLI quiz
+│   └── utilities/         → Small standalone scripts
+└── web/
+    ├── front/             → azertype-website, DOM and AJAX labs
+    └── php-poo/           → PHP OOP and MVC exercises
+```
+
+## Run
+
+Open a child folder and follow its README when present.
